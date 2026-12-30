@@ -35,7 +35,7 @@ function Amenities() {
                 loading="lazy"
                 decoding="async"
                 onError={(e) => {
-                  e.currentTarget.src = "/Amenity/amenity-img/waiting_lounge.svg";
+                  e.currentTarget.src = "/Amenity/amenity-img/waiting_lounge.webp";
                 }}
               />
             </motion.div>

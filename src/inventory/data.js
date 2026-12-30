@@ -4,7 +4,7 @@ export const inventoryUI = {
   // Brand & Media Assets
   logoSrc: "/Inventory/Riviera_logo.svg",
   logoAlt: "Riviera Select",
-  buildingSrc: "/Inventory/Front_building.svg",
+  buildingSrc: "/Inventory/Front_building.webp",
   buildingAlt: "Riviera Building 3D View",
   filterIconSrc: "/Inventory/Filter.svg",
   filterIconAlt: "Filter",

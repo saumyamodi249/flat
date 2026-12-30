@@ -37,7 +37,7 @@ function HomePage() {
           {!activeLayer ? (
             <motion.img
               key="building-view"
-              src="/UI IMG/Building.png"
+              src="/UI IMG/Building.webp"
               alt="Riviera Select property"
               draggable={false}
               loading="eager"
@@ -62,7 +62,7 @@ function HomePage() {
           ) : (
             <motion.img
               key="iscon-circle-view"
-              src="/UI IMG/Iscon circle.png"
+              src="/UI IMG/Iscon circle.webp"
               alt="Iscon Circle urban layer view"
               draggable={false}
               loading="eager"

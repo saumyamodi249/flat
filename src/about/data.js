@@ -33,7 +33,7 @@ export const aboutData = {
     subtitle: "A New Standard of Refined Living",
     description:
       "Welcome to Riviera Select — a thoughtfully crafted residential destination designed for those who value elegance, comfort, and connection. Set within a vibrant and fast-growing neighborhood, Riviera Select brings together contemporary architecture, open green surroundings, and elevated lifestyle amenities — creating a home that feels both exclusive and inviting. Here, everyday living transforms into a curated experience. Spacious residences, refined detailing, and seamless indoor-outdoor harmony define a lifestyle designed for modern families and forward-thinking homeowners.",
-    image: "/About/flat.svg",
+    image: "/About/flat.webp",
     imageAlt: "Riviera Select Building View",
   },
 

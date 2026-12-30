@@ -30,7 +30,7 @@ function AmenityView() {
             onLoad={() => setLoadedId(currentAmenity.id)}
             onError={(e) => {
               setLoadedId(currentAmenity.id);
-              e.currentTarget.src = "/Amenity/amenity-img/waiting_lounge.svg";
+              e.currentTarget.src = "/Amenity/amenity-img/waiting_lounge.webp";
             }}
             className="w-full h-full object-cover select-none"
           />
