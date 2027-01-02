@@ -116,3 +116,123 @@ src/inventory/
 2. **Strict Scroll Containment:** Flat table par 5 rows (200px) ki strict visibility aur boundary wheel trapping se layout stability 100% maintain rehti hai.
 3. **Responsive Architecture:** Mobile devices ke liye touch drawers aur carousel; Desktop ke liye 40%/60% dual-panel workstation layout.
 4. **Clean Code Standards:** Main page files 930+ lines se ghatkar clean 38 lines mein refactor ho chuki hain.
+
+---
+
+## 🗂️ Project Structure
+
+```text
+└── src/
+    ├── App.jsx                                # Root app component & routing
+    ├── index.css                              # Tailwind CSS theme tokens & global styles
+    ├── main.jsx                               # React entry point
+    ├── about/
+    │   ├── About.jsx                          # About component
+    │   ├── data.js                            # data module
+    │   ├── components/
+    │   │   └── SiteDetails.jsx                # Site Details component
+    │   └── pages/
+    │       ├── AboutPage.jsx                  # Page view (About Page)
+    │       ├── AboutTabs.jsx                  # Page view (About Tabs)
+    │       ├── Developer.jsx                  # Page view (Developer)
+    │       ├── Location.jsx                   # Page view (Location)
+    │       └── TheProject.jsx                 # Page view (The Project)
+    ├── amenities/
+    │   ├── Amenities.jsx                      # Amenities component
+    │   ├── data.js                            # data module
+    │   ├── components/
+    │   │   └── CategoryFilterBar.jsx          # Category Filter Bar component
+    │   └── pages/
+    │       ├── AmenityPage.jsx                # Page view (Amenity Page)
+    │       └── AmenityView.jsx                # Page view (Amenity View)
+    ├── api/
+    │   ├── maps/
+    │   │   └── mapsApi.js                     # maps Api module
+    │   ├── temptimeweather/
+    │   │   └── weather.js                     # weather module
+    │   └── UrbanDataLayers/
+    │       └── urbanData.js                   # urban Data module
+    ├── components/
+    │   ├── BottomNav.jsx                      # Bottom Nav component
+    │   └── TopNav.jsx                         # Top Nav component
+    ├── contact/
+    │   ├── Contact.jsx                        # Contact component
+    │   └── pages/
+    │       └── ContactPage.jsx                # Page view (Contact Page)
+    ├── gallery/
+    │   ├── data.js                            # data module
+    │   ├── Gallery.jsx                        # Gallery component
+    │   └── pages/
+    │       ├── All.jsx                        # Page view (All)
+    │       ├── Amenities.jsx                  # Page view (Amenities)
+    │       ├── Exterior.jsx                   # Page view (Exterior)
+    │       ├── GalleryPage.jsx                # Page view (Gallery Page)
+    │       ├── GalleryTabs.jsx                # Page view (Gallery Tabs)
+    │       └── Interior.jsx                   # Page view (Interior)
+    ├── home/
+    │   ├── data.js                            # data module
+    │   ├── Home.jsx                           # Home component
+    │   ├── components/
+    │   │   ├── UrbanDataLayers.jsx            # Urban Data Layers component
+    │   │   └── WeatherCard.jsx                # Weather Card component
+    │   └── pages/
+    │       └── HomePage.jsx                   # Page view (Home Page)
+    ├── hooks/
+    │   ├── useGeoLocation.js                  # Custom hook (use Geo Location)
+    │   └── usePanZoom.js                      # Custom hook (use Pan Zoom)
+    ├── inventory/
+    │   ├── data.js                            # data module
+    │   ├── Inventory.jsx                      # Inventory component
+    │   ├── components/
+    │   │   ├── AreaRangeSlider.jsx            # Area Range Slider component
+    │   │   ├── InventoryFilterControls.jsx    # Inventory Filter Controls component
+    │   │   ├── InventoryTable.jsx             # Inventory Table component
+    │   │   ├── MobileFilterModal.jsx          # Mobile Filter Modal component
+    │   │   └── MobileFlatsCarousel.jsx        # Mobile Flats Carousel component
+    │   ├── hooks/
+    │   │   └── useInventoryData.js            # Custom hook (use Inventory Data)
+    │   ├── pages/
+    │   │   ├── InventoryPage.jsx              # Page view (Inventory Page)
+    │   │   └── InventoryPageDetail.jsx        # Page view (Inventory Page Detail)
+    │   ├── store/
+    │   │   └── useInventoryStore.js           # State store (use Inventory Store)
+    │   └── views/
+    │       ├── InventoryFilterView.jsx        # Inventory Filter View component
+    │       └── InventoryIntroView.jsx         # Inventory Intro View component
+    └── maps/
+        ├── data.js                            # data module
+        ├── Maps.jsx                           # Maps component
+        ├── components/
+        │   ├── CategoryFilterBar.jsx          # Category Filter Bar component
+        │   ├── MapDetailCard.jsx              # Map Detail Card component
+        │   └── StreetViewModal.jsx            # Street View Modal component
+        └── pages/
+            ├── MapPage.jsx                    # Page view (Map Page)
+            └── MapView.jsx                    # Page view (Map View)
+
+public/                             # Static images, icons & media assets
+```
+
+---
+
+## 🔄 How the App Flows (Startup, Data & Maps)
+
+```mermaid
+flowchart TD
+    A["App Startup (main.jsx → App.jsx)"] --> B["Landing & Showcase (home, about, amenities, gallery)"]
+    B --> C["Inventory & Filtering (inventory/ + hooks/)"]
+    B --> D["Interactive Maps (maps/)"]
+    D --> E["API Layers (api/maps · UrbanDataLayers · temptimeweather)"]
+    C --> F["Inquiry & Contact (contact/)"]
+    D --> F
+```
+
+- **Startup:** Initializes routes and shared Zustand state for property browsing.
+- **Live Layers:** The map view combines `api/maps`, `UrbanDataLayers`, and `temptimeweather` for neighborhood context.
+- **User Journey:** Visitors explore residences, amenities, and galleries before inspecting unit inventory and submitting an inquiry.
+
+---
+
+## License
+
+Riviera Select is **licensed** under the [MIT License](LICENSE).
